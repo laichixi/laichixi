@@ -243,11 +243,13 @@ h2{font-family:var(--serif);font-size:clamp(26px,3.2vw,38px);font-weight:700;lin
 
 /* 门店 */
 .store-sec{background:var(--cream-2);}
-.store-grid{display:grid;grid-template-columns:1fr;gap:22px;}
+.store-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.store-item{position:relative;border-radius:3px;overflow:hidden;margin:0;aspect-ratio:3/2;background:#E9E1D4;}
+.store-item img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .6s ease;}
+.store-item:hover img{transform:scale(1.03);}
 .store-big{position:relative;border-radius:3px;overflow:hidden;}
 .store-big img{width:100%;height:auto;min-height:0;display:block;object-fit:cover;}
-.store-big img.store-full{object-fit:cover;}
-.store-two{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.store-two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
 .store-two figure{position:relative;border-radius:3px;overflow:hidden;margin:0;}
 .store-two img{width:100%;height:100%;min-height:240px;display:block;object-fit:cover;}
 .tagline{position:absolute;left:20px;top:20px;z-index:2;background:rgba(190,42,32,.94);color:#fff;font-size:12px;letter-spacing:.16em;padding:6px 12px;border-radius:2px;}
@@ -505,18 +507,19 @@ footer{background:var(--ink);color:rgba(242,234,224,.6);padding:60px 0 32px;font
       </div>
     </div>
     <div class="store-grid">
-      <figure class="store-big">
+      <figure class="store-item">
         <span class="tagline">门 店 实 拍</span>
-        <img class="store-full" src="img2.jpg" alt="河塘圩农家乐门店全景 门头招牌 肥东白龙镇青龙厂村" loading="lazy" decoding="async">
+        <img src="img2.jpg" alt="河塘圩农家乐门店全景 门头招牌 肥东白龙镇青龙厂村" loading="lazy" decoding="async">
       </figure>
-      <div class="store-two">
-        <figure>
-          <img src="img7.jpg" alt="农家乐包间" loading="lazy" decoding="async">
-        </figure>
-        <figure>
-          <img src="img4.jpg" alt="农家乐酒水柜" loading="lazy" decoding="async">
-        </figure>
-      </div>
+      <figure class="store-item">
+        <img src="img6.jpg" alt="河塘圩农家乐门头招牌 六个大字" loading="lazy" decoding="async">
+      </figure>
+      <figure class="store-item">
+        <img src="img7.jpg" alt="农家乐包间 堂食雅间" loading="lazy" decoding="async">
+      </figure>
+      <figure class="store-item">
+        <img src="img4.jpg" alt="农家乐酒水柜 白酒红酒饮料" loading="lazy" decoding="async">
+      </figure>
     </div>
   </div>
 </section>
