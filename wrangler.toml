@@ -1,0 +1,6 @@
+name = "laichixi"
+compatibility_date = "2026-12-10"
+
+# 纯静态站：把仓库根目录作为静态资源目录
+[assets]
+directory = "."
