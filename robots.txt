@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-mobile-gate
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://laichixi.com/sitemap.xml
+Host: https://laichixi.com

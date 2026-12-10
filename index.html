@@ -11,6 +11,13 @@
 <meta name="googlebot" content="index,follow">
 <meta name="baiduspider" content="index,follow">
 <meta name="format-detection" content="telephone=no">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="renderer" content="webkit">
+<meta name="force-rendering" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="referrer" content="no-referrer-when-downgrade">
 <meta name="theme-color" content="#BE2A20">
 <link rel="canonical" href="https://laichixi.com/">
 <link rel="alternate" hreflang="zh-CN" href="https://laichixi.com/">
@@ -130,7 +137,9 @@
 }
 </script>
 
-<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"></noscript>
 <style>
 :root{
   --ink:#1B1815;
@@ -234,12 +243,13 @@ h2{font-family:var(--serif);font-size:clamp(26px,3.2vw,38px);font-weight:700;lin
 
 /* 门店 */
 .store-sec{background:var(--cream-2);}
-.store-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;}
+.store-grid{display:grid;grid-template-columns:1fr;gap:22px;}
 .store-big{position:relative;border-radius:3px;overflow:hidden;}
-.store-big img{width:100%;height:100%;min-height:380px;object-fit:cover;}
-.store-two{display:flex;flex-direction:column;gap:22px;}
-.store-two figure{position:relative;border-radius:3px;overflow:hidden;flex:1;}
-.store-two img{width:100%;height:100%;min-height:179px;object-fit:cover;}
+.store-big img{width:100%;height:auto;min-height:0;display:block;object-fit:cover;}
+.store-big img.store-full{object-fit:cover;}
+.store-two{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.store-two figure{position:relative;border-radius:3px;overflow:hidden;margin:0;}
+.store-two img{width:100%;height:100%;min-height:240px;display:block;object-fit:cover;}
 .tagline{position:absolute;left:20px;top:20px;z-index:2;background:rgba(190,42,32,.94);color:#fff;font-size:12px;letter-spacing:.16em;padding:6px 12px;border-radius:2px;}
 
 /* 流程 */
@@ -367,7 +377,7 @@ footer{background:var(--ink);color:rgba(242,234,224,.6);padding:60px 0 32px;font
 <!-- ===== HERO ===== -->
 <div class="hero" id="top">
   <div class="hero-bg-img">
-    <img src="img6.jpg" alt="河塘圩农家乐门面">
+    <img src="img6.jpg" alt="河塘圩农家乐门面" fetchpriority="high" decoding="async">
   </div>
   <div class="wrap hero-in">
     <div class="eyebrow">河塘圩农家乐 · 肥东白龙镇</div>
@@ -442,16 +452,16 @@ footer{background:var(--ink);color:rgba(242,234,224,.6);padding:60px 0 32px;font
     </div>
     <div class="cure-grid">
       <figure class="cure-main">
-        <img src="img1.jpg" alt="河塘圩自制腌腊 腊肉腊鸭香肠">
+        <img src="img1.jpg" alt="河塘圩自制腌腊 腊肉腊鸭香肠" loading="lazy" decoding="async">
         <figcaption class="cure-cap"><b>自腌自晒的腊味</b><span>一排架子挂满，风吹足日头晒透，蒸出来才有那股香</span></figcaption>
       </figure>
       <div class="cure-side">
         <figure>
-          <img src="img8.jpg" alt="店门口晾晒的腊味">
+          <img src="img8.jpg" alt="店门口晾晒的腊味" loading="lazy" decoding="async">
           <figcaption class="cure-cap"><b>店门口就在晒</b><span>来吃饭的人抬头就能看见</span></figcaption>
         </figure>
         <figure>
-          <img src="img5.jpg" alt="自家菜园">
+          <img src="img5.jpg" alt="自家菜园" loading="lazy" decoding="async">
           <figcaption class="cure-cap"><b>菜园就在屋后</b><span>青菜现拔现炒，不泡水不隔夜</span></figcaption>
         </figure>
       </div>
@@ -468,7 +478,7 @@ footer{background:var(--ink);color:rgba(242,234,224,.6);padding:60px 0 32px;font
 <section id="truck">
   <div class="wrap truck-grid">
     <div class="truck-img">
-      <img src="img3.jpg" alt="河塘圩农家乐大席餐车">
+      <img src="img3.jpg" alt="河塘圩农家乐大席餐车" loading="lazy" decoding="async">
     </div>
     <div>
       <div class="sec-kicker">大 席 家 当</div>
@@ -497,14 +507,14 @@ footer{background:var(--ink);color:rgba(242,234,224,.6);padding:60px 0 32px;font
     <div class="store-grid">
       <figure class="store-big">
         <span class="tagline">门 店 实 拍</span>
-        <img src="img2.jpg" alt="河塘圩农家乐店面">
+        <img class="store-full" src="img2.jpg" alt="河塘圩农家乐门店全景 门头招牌 肥东白龙镇青龙厂村" loading="lazy" decoding="async">
       </figure>
       <div class="store-two">
         <figure>
-          <img src="img7.jpg" alt="农家乐包间">
+          <img src="img7.jpg" alt="农家乐包间" loading="lazy" decoding="async">
         </figure>
         <figure>
-          <img src="img4.jpg" alt="农家乐酒水柜">
+          <img src="img4.jpg" alt="农家乐酒水柜" loading="lazy" decoding="async">
         </figure>
       </div>
     </div>
